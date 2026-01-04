@@ -1,0 +1,15 @@
+image_id,room_id,image_label,image_path
+IMG001,R001,damp,damp/r001_img1.jpg
+IMG002,R002,wiring,wiring/r002_img1.jpg
+IMG003,R003,damp,damp/r003_img1.jpg
+IMG004,R004,crack,crack/r004_img1.jpg
+IMG005,R005,ok,ok/r005_img1.jpg
+IMG006,R006,wiring,wiring/r006_img1.jpg
+IMG007,R007,damp,damp/r007_img1.jpg
+IMG008,R008,crack,crack/r008_img1.jpg
+IMG009,R009,ok,ok/r009_img1.jpg
+IMG010,R010,damp,damp/r010_img1.jpg
+IMG011,R011,damp,damp/r011_img1.jpg
+IMG012,R012,wiring,wiring/r012_img1.jpg
+IMG013,R013,ok,ok/r013_img1.jpg
+IMG014,R014,crack,crack/r014_img1.jpg

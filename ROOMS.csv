@@ -1,0 +1,15 @@
+room_id,property_id,room_type
+R001,P001,Bedroom
+R002,P001,Kitchen
+R003,P001,Bathroom
+R004,P001,Living Room
+R005,P002,Bedroom
+R006,P002,Kitchen
+R007,P002,Bathroom
+R008,P003,Bedroom
+R009,P003,Living Room
+R010,P003,Bathroom
+R011,P004,Bedroom
+R012,P004,Kitchen
+R013,P005,Bedroom
+R014,P005,Living Room

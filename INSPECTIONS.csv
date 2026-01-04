@@ -1,0 +1,19 @@
+inspection_id,room_id,inspector_notes,inspection_date
+I001,R001,Damp patches observed near window wall,1/1/2024
+I002,R002,Exposed electrical wiring below kitchen sink,1/1/2024
+I003,R003,Water seepage visible behind bathroom tiles,1/2/2024
+I004,R004,Minor cracks observed on ceiling beam,1/2/2024
+I005,R005,Room appears structurally sound with no visible defects,1/3/2024
+I006,R006,Loose electrical wiring near switchboard,1/3/2024
+I007,R007,Damp smell and moisture marks on bathroom wall,1/4/2024
+I008,R008,Hairline cracks on bedroom wall near door frame,1/5/2024
+I009,R009,Living room flooring and walls appear in good condition,1/6/2024
+I010,R010,Water leakage observed near wash basin plumbing,1/7/2024
+I011,R011,Dampness observed on lower section of bedroom wall,1/8/2024
+I012,R012,Exposed wiring seen near electrical panel,1/9/2024
+I013,R013,Bedroom has no visible cracks or dampness,1/10/2024
+I014,R014,Minor surface cracks visible near balcony door,1/11/2024
+I015,R002,Moisture buildup detected near kitchen chimney area,1/12/2024
+I016,R004,Living room walls appear dry and structurally stable,1/13/2024
+I017,R007,Seepage observed around bathroom pipe joints,1/14/2024
+I018,R011,Cracks visible on ceiling plaster,1/15/2024
